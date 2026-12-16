@@ -1,0 +1,29 @@
+html[data-mode] {
+  --lime: #efff00;
+  --lime-strong: #7d8700;
+  --paper: #fcffe8;
+  --panel: #f4ff99;
+  --line: #becb47;
+}
+html[data-mode="online"] {
+  --lime: #ff9a38;
+  --lime-strong: #a74b00;
+  --paper: #fff5ea;
+  --panel: #ffdbb9;
+  --line: #de9e67;
+}
+html[data-mode] body { background: var(--paper); }
+html[data-mode] .saved-item { background: var(--panel); }
+html[data-mode="online"] .btn[hidden] { display: none; }
+#systemsCloudActions { margin-bottom: 12px; }
+.cloud-dialog {
+  width: min(94vw, 560px);
+  max-height: 90vh;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.cloud-dialog::backdrop { background: #10182099; }
+.cloud-dialog input, .cloud-dialog select { display: block; width: 100%; margin: 8px 0; }
+.cloud-dialog pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 50vh; overflow: auto; }
+.cloud-dialog .btn { margin: 4px; }

@@ -1,0 +1,20 @@
+{
+  "name": "SISTEMAS ONLINE",
+  "short_name": "SISTEMAS ONLINE",
+  "description": "Creacion y archivo de informes tecnicos por sistema.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff5ea",
+  "theme_color": "#ff9a38",
+  "icons": [
+    {
+      "src": "icons/sistemas.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
+
